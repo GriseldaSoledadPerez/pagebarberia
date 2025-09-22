@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Contato - Barbearia Alura</title>
+
+    <link rel="stylesheet" href="reset.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css?family=Montserrat&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <header>
+      <div class="caixa">
+        <h1><img src="recursos/logobarber2.png" alt="Logo da Barbearia" /></h1>
+
+        <nav>
+          <ul>
+            <li><a href="index.html" class="menu">Home</a></li>
+            <li><a href="produtos.html" class="menu">Produtos</a></li>
+            <li><a href="contato.html" class="menu">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="maincontacto">
+      <form action="https://formspree.io/f/xnngavqq" method="POST">
+  <label for="nomesobrenome">Nombre o apodo</label>
+  <input type="text" id="nomesobrenome" name="nombre" class="input-padrao" required />
+
+  <label for="email">Email</label>
+  <input
+    type="email"
+    id="email"
+    name="email"
+    class="input-padrao"
+    required
+    placeholder="email@dominio.com"
+  />
+
+  <label for="telefone">Telefono</label>
+  <input
+    type="tel"
+    id="telefone"
+    name="telefono"
+    class="input-padrao"
+    required
+    placeholder="(XX) XXXXX-XXXX"
+  />
+
+  <label for="mensagem">Mensaje</label>
+  <textarea
+    cols="70"
+    rows="10"
+    placeholder="Agenda tu turno"
+    id="mensagem"
+    name="mensaje"
+    class="input-padrao"
+    required
+  ></textarea>
+
+  <fieldset class="elegir">
+    <legend>Como prefiere que nos contactemos:</legend>
+    <label for="radio-email">
+      <input
+        type="radio"
+        name="contato"
+        value="email"
+        id="radio-email"
+      />
+      Email
+    </label>
+
+    <label for="radio-telefone">
+      <input
+        type="radio"
+        name="contato"
+        value="telefono"
+        id="radio-telefone"
+      />
+      Telefono
+    </label>
+
+    <label for="radio-whatsapp">
+      <input
+        type="radio"
+        name="contato"
+        value="whatsapp"
+        id="radio-whatsapp"
+        checked
+      />
+      WhatsApp
+    </label>
+  </fieldset>
+
+  <div class="separar">
+    <fieldset>
+      <legend>¿En qué horario prefiere ser atendido?</legend>
+      <select class="opciones" name="horario">
+        <option>Mañana</option>
+        <option>Tarde</option>
+        <option>Noche</option>
+      </select>
+    </fieldset>
+    <fieldset class="contboton">
+      <input type="submit" value="Enviar" class="enviar" />
+    </fieldset>
+  </div>
+</form>
+
+
+      <table>
+        <tr>
+          <td>Dia</td>
+          <td>Horario</td>
+        </tr>
+        <tr>
+          <td>Lunes a</td>
+          <td>10h ~ 20h</td>
+        </tr>
+        <tr>
+          <td>Viernes</td>
+          <td>10h ~ 20h</td>
+        </tr>
+        <tr>
+          <td>Sabado</td>
+          <td>9h ~ 21h</td>
+        </tr>
+      </table>
+    </main>
+
+    <footer>
+      <img src="recursos/logobarber2.png" alt="Logo da Barbearia" />
+      <p class="copyright">© Copyright Perez Griselda Soledad- 2025</p>
+    </footer>
+    	<a href="https://wa.me/5491132026686" class="whatsapp-float" target="_blank">
+  <img src="recursos/icon-whatsap.jpg" alt="WhatsApp">
+  </body>
+</html>

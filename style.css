@@ -1,0 +1,391 @@
+body {
+  font-family: 'Montserrat', sans-serif;
+}
+
+header {
+  background: #e2e1e1;
+  padding: 20px 0;
+}
+
+.caixa {
+  position: relative;
+  width: 940px;
+  margin: 0 auto;
+}
+
+nav {
+  position: absolute;
+  top: 110px;
+  right: 0;
+}
+
+nav li {
+  display: inline;
+  margin: 0 0 0 10px;
+}
+
+nav a {
+  text-transform: uppercase;
+  color: #8a0000;
+  font-weight: bold;
+  font-size: 22px;
+  text-decoration: none;
+}
+
+a.menu {
+    position: relative;
+    text-decoration: none;
+    color: #01097c;
+    font-size: clamp(0.9rem,1.3vw,1.2rem) ;
+    letter-spacing: 0.5px;
+    padding: 8px 11px;
+    transition:  color 0.3s ease;
+}
+a.menu::before {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background-color: #8a0000;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    transition: width 0.4s ease;
+}
+a.menu:hover{
+    color: #8a0000;
+}
+a.menu:hover::before{
+    width: 100%;
+}
+
+.produtos {
+  width: 940px;
+  margin: 0 auto;
+  padding: 50px 0;
+}
+
+.produtos li {
+  background-color: #fefefe;
+  display: inline-block;
+  text-align: center;
+  width: 30%;
+  vertical-align: top;
+  margin: 0 1.5%;
+  padding: 30px 20px;
+  box-sizing: border-box;
+  border: 2px solid #000000;
+  border-radius: 10px;
+}
+
+.produtos li:hover {
+  border-color: #b30909;
+}
+
+.produtos li:active {
+  border-color: #093ce4;
+}
+
+.produtos li:hover h2 {
+  font-size: 32px;
+}
+
+.produtos h2 {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.produto-descricao {
+  font-size: 18px;
+}
+
+.produto-preco {
+  font-size: 22px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+.whatsapp-float {
+  position: fixed;           /* fijo en la pantalla */
+  width: 70px;
+  height: 70px;
+  bottom: 60px;              /* separación desde el borde inferior */
+  right: 70px;               /* separación desde el borde derecho */
+  background-color: #25d366; /* verde WhatsApp */
+  color: #FFF;
+  border-radius: 50px;       /* redondeado */
+  text-align: center;
+  box-shadow: 2px 2px 3px #636262;
+  z-index: 1000;             /* que quede encima del resto */
+  display: flex;             /* para centrar el icono dentro */
+  justify-content: center;
+  align-items: center;
+}
+
+.whatsapp-float img {
+  width: 40px; /* tamaño del ícono dentro del botón */
+  height: 40px;
+}
+
+
+footer {
+  text-align: center;
+  background: url('recursos/bg.jpg');
+  padding: 40px 0;
+}
+footer img{
+  box-shadow: 0 0 20px 5px rgb(1, 107, 179); /* color y difuminado */
+  border-radius: 8px;
+}
+
+.copyright {
+  color: #ffffff;
+  font-size: 13px;
+  margin: 40px 0 10px;
+}
+.maincontacto{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: url('recursos/fondomain.jpeg');
+}
+
+form {
+  margin: 40px 0;
+  border: 1px solid #000000;     /* Borde gris */
+  border-radius: 10px;        /* Bordes redondeados */
+  box-shadow: 0 0 10px rgba(0,0,0,0.1); /* Sombra leve */
+  background-color: #f9f9f9;  /* Fondo del formulario */ 
+  padding: 20px;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.658);
+  font-weight: 600;
+  display: flex;
+  flex-direction: column; /* uno debajo del otro */
+  align-items: center;
+} 
+.separar{
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+
+form label,
+form legend {
+  display: block;
+  font-size: 20px;
+  margin: 0 0 10px;
+}
+input{
+  border-radius: 16px;
+}
+.elegir{
+  margin: 10px 0 12px 0;
+}
+.opciones{
+  width: 100%;
+  padding: 10px 8px;
+  border-radius: 15px;
+}
+
+.input-padrao {
+  display: block;
+  margin: 0 0 20px;
+  padding: 10px 25px;
+  width: 50%;
+}
+.checkbox {
+  margin: 20px 0;
+}
+
+.enviar {
+  position: relative;
+  left: 120px;
+  width: 20%;
+  padding: 15px 0;
+  background: rgb(3, 6, 197);
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  border: none;
+  border-radius: 5px;
+  transition: 1s all;
+  cursor: pointer;
+  box-shadow: 0 0 10px #b80505de, 0 0 10px #b80505de, 0 0 30px #b80505de;
+}
+
+.enviar:hover {
+  background: rgb(150, 5, 5);
+  transform: scale(1.2);
+}
+
+table {
+  margin: 20px 0 40px;
+}
+
+thead {
+  background: #555555;
+  color: white;
+  font-weight: bold;
+}
+
+td,
+th {
+  background-color: #f9f9f9;
+  border: 1px solid #000000;
+  padding: 8px 15px;
+}
+
+/* css da página inicial */
+.banner {
+  width: 100%;
+}
+
+.titulo-principal {
+  text-align: center;
+  font-size: 2em;
+  margin: 0 0 1em;
+  clear: left;
+}
+
+.principal {
+  padding: 3em 0;
+  background: #fefefe;
+  width: 940px;
+  margin: 0 auto;
+}
+
+.principal p {
+  margin: 0 0 1em;
+}
+
+.principal strong {
+  font-weight: bold;
+}
+
+.principal em {
+  font-style: italic;
+}
+
+.utensilios {
+  width: 120px;
+  float: left;
+  margin: 0 20px 20px 0;
+}
+
+.mapa {
+  padding: 3em 0;
+  background: linear-gradient(#fefefe, #888888);
+}
+
+.mapa-conteudo {
+  width: 940px;
+  margin: 0 auto;
+}
+
+.mapa p {
+  margin: 0 0 2em;
+  text-align: center;
+}
+.fondomain{
+    background: url('recursos/fondomain.jpeg');
+}
+.beneficios {
+  padding: 2em 0;
+  background: #888888;
+}
+
+.conteudo-beneficios {
+  width: 640px;
+  margin: 0 auto;
+}
+
+.lista-beneficios {
+  width: 40%;
+  display: inline-block;
+  vertical-align: top;
+}
+
+.itens {
+  line-height: 1.5;
+}
+
+.itens:first-child {
+  font-weight: bold;
+}
+
+.itens:before {
+  content: '🟊';
+}
+
+.imagem-beneficios {
+  width: 60%;
+  opacity: 1;
+  transition: 400ms;
+  box-shadow: 10px 10px 10px 0 #000000;
+}
+
+.imagem-beneficios:hover {
+  opacity: 0.3;
+}
+
+.video {
+  width: 560px;
+  margin: 2em auto;
+}
+
+@media screen and (max-width: 1024px) {
+  .caixa,
+  .principal,
+  .conteudo-beneficios,
+  .mapa-conteudo,
+  .video {
+    width: auto;
+  }
+
+  .produtos {
+    width: 100%;
+  }
+
+  h1 {
+    text-align: center;
+  }
+
+  nav {
+    position: static;
+    width: 80%;
+    margin: 0px auto;
+  }
+
+  .principal p {
+    margin: 0px 10px 1em;
+  }
+
+  .lista-beneficios,
+  .imagem-beneficios {
+    width: 100%;
+    margin: 10px auto;
+  }
+
+  .itens {
+    padding: 0px 0px 0px 15px;
+  }
+
+  /* Podutos =========== */
+
+  .produtos li {
+    display: block;
+    width: 90%;
+    margin: 10px auto;
+  }
+
+  /* Contatos ======== */
+  form {
+    margin: 40px 10px;
+  }
+
+  /* Table ============= */
+  table {
+    margin: 20px 0 40px 10px;
+  }
+}
